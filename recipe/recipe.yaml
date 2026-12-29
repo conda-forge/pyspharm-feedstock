@@ -13,7 +13,7 @@ source:
   sha256: e579c8d72f09a3f9c6c797f67097f028793b3d37eb84dcca17f1a2655da76f3a
 
 build:
-  number: 1017
+  number: 1018
   skip: win
   script:
     # Cross-compilation stuff vendored from numpy-feedstock
@@ -54,7 +54,7 @@ requirements:
     - meson-python
   run:
     - python
-    - ${{ pin_compatible('numpy') }}
+    - numpy
 
 tests:
   - python:
