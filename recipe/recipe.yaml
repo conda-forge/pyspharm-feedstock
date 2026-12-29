@@ -72,7 +72,8 @@ tests:
       run:
         - python
         - numpy
-        - pytest
+        # 9.2 rejects the float32 tolerances in the upstream tests
+        - pytest <9.2
         - pytest-rerunfailures
         - hypothesis
     script:
